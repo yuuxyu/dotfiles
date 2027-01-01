@@ -18,7 +18,6 @@ export PATH="$PATH:$GOPATH/bin"
 
 alias vim='nvim'
 alias zed='zeditor'
-alias open='(setsid xdg-open . >/dev/null 2>&1 &)'
 
 # Fuzzy-jump to a ghq-managed repo with fzf
 pg() {
